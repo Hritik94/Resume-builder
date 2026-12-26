@@ -1,0 +1,53 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Outfit", sans-serif;
+   font-variant-numeric: lining-nums tabular-nums;
+
+  color: #18181b;
+  background: #fafafa;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Keep resume sections and headings together when possible */
+#resume-preview section {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+#resume-preview h2,
+#resume-preview h3 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* #resume-preview {
+  font-variant-numeric: lining-nums tabular-nums;
+} */
