@@ -31,7 +31,7 @@ const normalizedEmail = email.trim().toLowerCase();
 
 const existingUser = await User.findOne({ email: normalizedEmail });
 
-if (existingUser) {
+if (!existingUser) {
   return res.status(409).json({
     success: false,
     message: "An account with this email already exists",
@@ -131,14 +131,10 @@ return res.status(200).json({
 
 } catch (error) {
 console.error("Login error:", error.message);
-
-
 return res.status(500).json({
   success: false,
   message: "Unable to log in at the moment",
 });
-
-
 }
 };
 
